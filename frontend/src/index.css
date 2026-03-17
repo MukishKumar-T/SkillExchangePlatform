@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  .btn-primary {
+    @apply btn bg-primary-600 text-white hover:bg-primary-500 focus:ring-primary-500;
+  }
+  .btn-secondary {
+    @apply btn bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 focus:ring-primary-500;
+  }
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border border-slate-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 outline-none transition-all;
+  }
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+}
+
+/* Custom Calendar Styles */
+.react-calendar {
+  @apply w-full rounded-xl border border-slate-200 bg-white p-4 shadow-sm font-sans !important;
+}
+.react-calendar__navigation button {
+  @apply rounded-lg hover:bg-slate-100 p-2 font-semibold !important;
+}
+.react-calendar__tile {
+  @apply rounded-lg p-3 hover:bg-primary-50 font-medium !important;
+}
+.react-calendar__tile--active {
+  @apply bg-primary-600 text-white hover:bg-primary-700 !important;
+}
+.react-calendar__tile--now {
+  @apply bg-secondary-50 text-secondary-600 font-bold !important;
+}
